@@ -1,7 +1,7 @@
 // Your Game Character's One-Line Yelp Review of How You Play.
 // The party healer files the review: forty revives, ninety-nine
 // hoarded potions saved "for later", and a funeral that arrived
-// before later ever did. One star; would not party again.
+// before later ever did. One star; would not party again, ever.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
