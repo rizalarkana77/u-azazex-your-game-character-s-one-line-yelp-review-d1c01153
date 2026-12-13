@@ -8,7 +8,7 @@ import { join } from "node:path";
 const review =
   "★☆☆☆☆ I'm the party healer: I revived him 40 times while he " +
   "hoarded 99 potions 'for later' — later never came, but my " +
-  "funeral did, and he still has all 99. Would not party again.";
+  "funeral did, and he still has all 99. Would not party again, ever.";
 
 const length = [...review].length;
 if (length < 1 || length > 199) {
